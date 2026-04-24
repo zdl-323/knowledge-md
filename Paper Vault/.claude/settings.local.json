@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//c/Users/unvdb/.claude/skills/start-my-day/**)",
+      "Bash(python scripts/scan_existing_notes.py --vault \"D:\\\\Obsidian\\\\Paper Vault\" --output existing_notes_index.json)",
+      "Bash(python scripts/search_arxiv.py --config \"D:\\\\Obsidian\\\\Paper Vault\\\\99_System\\\\Config\\\\research_interests.yaml\" --output arxiv_filtered.json --max-results 200 --top-n 10 --categories \"cs.AI,cs.LG,cs.CL,cs.CV,cs.MM,cs.MA,cs.RO\" --target-date \"2026-03-23\")",
+      "Skill(extract-paper-images)",
+      "Skill(paper-analyze)"
+    ]
+  }
+}

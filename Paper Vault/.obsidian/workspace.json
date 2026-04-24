@@ -1,0 +1,206 @@
+{
+  "main": {
+    "id": "318103386d439807",
+    "type": "split",
+    "children": [
+      {
+        "id": "f2133c8daee7fd24",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "40738721f1cbceb4",
+            "type": "leaf",
+            "state": {
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "新标签页"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "e969d29cf8a4e8e5",
+    "type": "split",
+    "children": [
+      {
+        "id": "4e88644f1a23aa88",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "9c9c21e91d55cbdc",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "文件列表"
+            }
+          },
+          {
+            "id": "18f965ce60ce3252",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "搜索"
+            }
+          },
+          {
+            "id": "42dbdfbd980a7fe1",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "书签"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "59227448844cc90c",
+    "type": "split",
+    "children": [
+      {
+        "id": "ded19b748383d791",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "833201e5b42ba207",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "10_Daily/2026-03-23论文推荐.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "2026-03-23论文推荐 的反向链接列表"
+            }
+          },
+          {
+            "id": "fd8b2b7bd5d5fa20",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "10_Daily/2026-03-23论文推荐.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "2026-03-23论文推荐 的出链列表"
+            }
+          },
+          {
+            "id": "f54cdd46b0bf917e",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "标签"
+            }
+          },
+          {
+            "id": "a6ec90271206de22",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "添加笔记属性"
+            }
+          },
+          {
+            "id": "fc5f1f1108697965",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "10_Daily/2026-03-23论文推荐.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "2026-03-23论文推荐 的大纲"
+            }
+          },
+          {
+            "id": "fcd9f4a353355765",
+            "type": "leaf",
+            "state": {
+              "type": "claudian-view",
+              "state": {},
+              "icon": "bot",
+              "title": "Claudian"
+            }
+          }
+        ],
+        "currentTab": 5
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:打开快速切换": false,
+      "graph:查看关系图谱": false,
+      "canvas:新建白板": false,
+      "daily-notes:打开/创建今天的日记": false,
+      "templates:插入模板": false,
+      "command-palette:打开命令面板": false,
+      "bases:新建数据库": false,
+      "claudian:Open Claudian": false
+    }
+  },
+  "active": "9c9c21e91d55cbdc",
+  "lastOpenFiles": [
+    "10_Daily/2026-03-23论文推荐.md",
+    "未命名",
+    "未命名.base",
+    "20_Research/Papers/大模型/Dual_Path_Attribution/images/component_attr_llama2.png",
+    "20_Research/Papers/大模型/Semantic_Token_Clustering_for_Efficient_Uncertainty_Quantification_in_Large_Language_Models.md",
+    "20_Research/Papers/大模型/A_Subgoal-driven_Framework_for_Improving_Long-Horizon_LLM_Agents.md",
+    "20_Research/Papers/大模型/Dual_Path_Attribution__Efficient_Attribution_for_SwiGLU-Transformers_through_Layer-Wise_Target_Propagation.md",
+    "20_Research/Papers/大模型/Dual_Path_Attribution/images/imdb_example.png",
+    "20_Research/Papers/大模型/Dual_Path_Attribution/images/component_attr_mistral.png",
+    "20_Research/Papers/大模型/Dual_Path_Attribution/images/component_attr_llama3.png"
+  ]
+}
